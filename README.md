@@ -1,88 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:38BDF8,100:0F172A&height=220&section=header&text=Abdee%20Raja%20Alfarizi&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Informatics%20Student%20%E2%80%A2%20Graphic%20Designer%20%E2%80%A2%20Photographer&descAlignY=55&descSize=16&descColor=94A3B8" width="100%"/>
+# Abdee Alfarizi
 
-<br/>
+**Informatics student and graphic designer building native software for Windows and Android.**<br/>
+I handle the whole product: interface design, implementation and the releases that reach users.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=Designing+with+intention;Shooting+with+patience;Building+with+code" />
+<sub>Open to internships and freelance work in UI design and app development.</sub>
 
-<br/><br/>
-
-<a href="mailto:abdeerajaalfarizi@gmail.com"><img src="https://img.shields.io/badge/-Gmail-0D1117?style=flat-square&logo=gmail&logoColor=D14836" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/abdee-alfarizi2507/?isSelfProfile=true"><img src="https://img.shields.io/badge/-LinkedIn-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" /></a>&nbsp;
-<a href="https://www.tiktok.com/@kreativa.dev"><img src="https://img.shields.io/badge/-TikTok-0D1117?style=flat-square&logo=tiktok&logoColor=ffffff" /></a>&nbsp;
-<img src="https://komarev.com/ghpvc/?username=abdeealfarizi&style=flat-square&color=38BDF8&label=Profile+Views" />
+<a href="mailto:abdeerajaalfarizi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"/></a>
+<a href="https://www.tiktok.com/@kreativa.dev"><img src="https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white"/></a>
+<a href="https://saweria.co/kreativadev"><img src="https://img.shields.io/badge/Saweria-FAAE2B?style=flat-square&logo=buymeacoffee&logoColor=black"/></a>
 
 </div>
 
 <br/>
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+## Featured project
 
-### Who I Am
+### [ABRA](https://github.com/abdeealfarizi/abra)
 
-Informatics student with a strong interest in graphic design and photography. I enjoy combining a visual eye with technical skill — designing clean, intentional work and building things with code. Always exploring new tools and ways to tell a story through images.
+<a href="https://abdeealfarizi.github.io/abra-site/"><img src="assets/abra.jpg" alt="ABRA interface: Quick Panel, Visor, widgets and Quick Search" width="100%"/></a>
 
-> *"Good design is obvious. Great design is transparent."*
-
-</td>
-<td width="45%" valign="top">
-
-### Toolkit
+A native desktop environment for Windows 11. ABRA adds a dock, a notch-style status area, a quick settings panel, system-wide search and desktop widgets, all in one consistent glass design. Written in Rust, it runs in about 15 MB of RAM and collects no data.
 
 <p>
-<img src="https://img.shields.io/badge/Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Affinity_by_Canva-1B1B1B?style=flat-square&logo=affinitydesigner&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<a href="https://github.com/abdeealfarizi/abra/releases"><img src="https://img.shields.io/github/downloads/abdeealfarizi/abra/total?style=flat-square&label=downloads&color=2ea44f"/></a>
+<a href="https://github.com/abdeealfarizi/abra/stargazers"><img src="https://img.shields.io/github/stars/abdeealfarizi/abra?style=flat-square&color=f5c518"/></a>
+<a href="https://github.com/abdeealfarizi/abra/releases/latest"><img src="https://img.shields.io/github/v/release/abdeealfarizi/abra?include_prereleases&style=flat-square&label=latest"/></a>
+<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
 </p>
+
+[Website](https://abdeealfarizi.github.io/abra-site/) · [Download](https://github.com/abdeealfarizi/abra/releases/latest) · [Source code](https://github.com/abdeealfarizi/abra) · [Support development](https://saweria.co/kreativadev)
+
+<br/>
+
+## Other projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Panon](https://github.com/abdeealfarizi/panon)
+
+An Android overlay that turns the area around the punch-hole camera into a live status pill for music, synced lyrics and notifications. Works without root and collects no data.
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
+<img src="https://img.shields.io/badge/status-early_access-orange?style=flat-square"/>
+
+<!-- TODO: add assets/panon.gif (short screen recording of the pill) -->
+
+</td>
+<td width="50%" valign="top">
+
+### [Portfolio](https://github.com/abdeealfarizi/portfolio2026)
+
+<img src="assets/portfolio.png" alt="Portfolio website" width="100%"/>
+
+A personal portfolio presented as a social media feed, with each piece of work shown as a post. Bilingual (Indonesian and English), with all content stored in the repository and managed through Keystatic.
+
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:38BDF8,100:0F172A&height=4" width="100%"/>
+**Research:** [Image Enhancement](https://github.com/abdeealfarizi/image-enhancement-new), a Streamlit lab that compares CLAHE, CLAHE-NLM and NLM-CLAHE for low-light images using five image quality metrics (MSE, RMSE, PSNR, SSIM, FSIM).
 
-<div align="center">
+<br/>
 
-### Through My Lens
+## Tools
 
-<img src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/06850b0267f67dd1a135781c8ed6b47c8a06c9ea/assets/1.JPG" width="23%" style="border-radius:8px"/>
-<img src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/06850b0267f67dd1a135781c8ed6b47c8a06c9ea/assets/2.JPG" width="23%" style="border-radius:8px"/>
-<img src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/06850b0267f67dd1a135781c8ed6b47c8a06c9ea/assets/3.JPG" width="23%" style="border-radius:8px"/>
-<img src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/06850b0267f67dd1a135781c8ed6b47c8a06c9ea/assets/4.jpg" width="23%" style="border-radius:8px"/>
+<p>
+<img src="assets/icons/claude.svg" width="48" alt="Claude" title="Claude"/>&nbsp;
+<img src="assets/icons/py.svg" width="48" alt="Python" title="Python"/>&nbsp;
+<img src="assets/icons/nextjs.svg" width="48" alt="Next.js" title="Next.js"/>&nbsp;
+<img src="assets/icons/rust.svg" width="48" alt="Rust" title="Rust"/>&nbsp;
+<img src="assets/icons/kotlin.svg" width="48" alt="Kotlin" title="Kotlin"/>&nbsp;
+<img src="assets/icons/affinity.svg" width="48" alt="Affinity" title="Affinity"/>&nbsp;
+<img src="assets/icons/canva.svg" width="48" alt="Canva" title="Canva"/>
+</p>
 
-</div>
+<sub>I work with Claude as a coding assistant. Product decisions, design and code review remain my own.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:38BDF8,100:0F172A&height=4" width="100%"/>
+<br/>
 
-<div align="center">
+## Photography
 
-### GitHub Overview
+<p>
+<img src="assets/lens-1.jpg" width="24%" alt="Photo 1"/> <img src="assets/lens-2.jpg" width="24%" alt="Photo 2"/> <img src="assets/lens-3.jpg" width="24%" alt="Photo 3"/> <img src="assets/lens-4.jpg" width="24%" alt="Photo 4"/>
+</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abdeealfarizi&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdeealfarizi&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=38BDF8"/>
+<br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdeealfarizi&theme=dark&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:38BDF8,100:0F172A&height=4" width="100%"/>
-
-<div align="center">
-
-### Contribution
+## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/github-contribution-grid-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/contributions-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/contributions-light.svg"/>
+  <img alt="Contribution activity over the last year" src="https://raw.githubusercontent.com/abdeealfarizi/abdeealfarizi/output/contributions-dark.svg" width="100%"/>
 </picture>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:38BDF8,100:0F172A&height=120&section=footer" width="100%"/>
